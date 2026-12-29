@@ -1,5 +1,5 @@
 
-// Load Separate HTML Sections
+
 async function loadSections() {
 
     const sections = [
@@ -27,15 +27,15 @@ async function loadSections() {
         }
     }
 
-    // Initialize other JavaScript after sections load
+
     initializeWebsite();
 }
 
 
-// Newsletter Form & Logo Click
+
 function initializeWebsite() {
 
-    // Newsletter Form
+   
     const newsletterForm = document.getElementById("newsletterForm");
 
     if (newsletterForm) {
@@ -49,7 +49,7 @@ function initializeWebsite() {
     }
 
 
-    // Logo Click - Back to Top
+ 
     const logo = document.querySelector(".logo");
 
     if (logo) {
@@ -63,6 +63,4 @@ function initializeWebsite() {
 
 }
 
-
-// Start Website
 loadSections();
